@@ -1,6 +1,12 @@
 # **Manual del programador**
 
-![image](https://revistabyte.es/wp-content/uploads/2020/02/10-libros-para-aprender-a-programar-696x522.jpg)
+</br>
+
+<div align="center">
+  <img src="https://revistabyte.es/wp-content/uploads/2020/02/10-libros-para-aprender-a-programar-696x522.jpg" width="500px" />
+</div>
+
+</br>
 
 ## Índice
    1. [Introducción](#P1)
