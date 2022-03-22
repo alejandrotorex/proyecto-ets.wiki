@@ -1,6 +1,9 @@
 # **MANUAL DE USUARIO**
 
-![image](https://user-images.githubusercontent.com/73603195/159473731-1b03a208-a380-42e5-9624-e9a48241653f.png)
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73603195/159473731-1b03a208-a380-42e5-9624-e9a48241653f.png" width="800px" />
+</div>
+
 
 ### Índice
    1. [Introducción](#P1)
